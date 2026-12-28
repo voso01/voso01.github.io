@@ -51,8 +51,7 @@
     e.currentTarget.setAttribute('aria-expanded', open);
   });
 
-  // Ô quảng cáo trên player che nút xem: bấm một lần l�  tắt ô v�  mở phim
-  $('.over button')?.addEventListener('click', e => { e.target.closest('.over').remove(); $('.start')?.click(); });
+  
 
   // Gợi ý tìm kiếm
   const q = $('#q'), box = $('#suggest');
